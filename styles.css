@@ -250,7 +250,7 @@ FEATURES
     color: #fabf2a;
 }   
 
-.book__price--normal {
+.book__price__normal {
     text-decoration: line-through;
     padding-right: 6px;
     color: #BFBFBF;
