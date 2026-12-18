@@ -225,7 +225,10 @@ FEATURES
 }
 
 .books {
-    display: flex;
+  display: flex;       /* enable flexbox */
+  flex-wrap: wrap;     /* allow wrapping */
+  flex-direction: row; /* horizontal by default */
+  gap: 5px;           /* space between books */
 }
 
 .book {
